@@ -18,6 +18,8 @@ becoming_view: overview
   href="{{ '/assets/css/becoming-daily.css' | relative_url }}"
 >
 
+<p><strong>Becoming — application indépendante / Standalone app:</strong> <a href="https://evenson0.github.io/Becoming/">Ouvrir Becoming / Open Becoming ↗</a> · <a href="https://evenson0.github.io/BUILD/">BUILD ↗</a></p>
+
 {% include becoming/app.html %}
 
 {% include becoming/daily.html %}
