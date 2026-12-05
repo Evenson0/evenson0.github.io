@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-04T20:54:49.032652+00:00",
+  "updated_at": "2026-12-05T02:55:41.901036+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7297.9902,
-        "change_pct": -1.458,
+        "price": 7297.0698,
+        "change_pct": -1.471,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24171.1152,
-        "change_pct": -2.43,
+        "price": 24186.7793,
+        "change_pct": -2.366,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 50796.1602,
-        "change_pct": -0.705,
+        "price": 50760.7891,
+        "change_pct": -0.774,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35427.4414,
-        "change_pct": -0.124,
+        "price": 35458.8281,
+        "change_pct": -0.036,
         "low_52w": 31170.0,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.94,
-        "change_pct": 0.0,
+        "price": 52.96,
+        "change_pct": 0.038,
         "low_52w": 46.15,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2772.8516,
-        "change_pct": -0.21,
+        "price": 2772.9048,
+        "change_pct": -0.209,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10976.2598,
-        "change_pct": 0.455,
+        "price": 10976.2998,
+        "change_pct": 0.456,
         "low_52w": 9642.0,
-        "high_52w": 10976.2598
+        "high_52w": 10976.2998
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 61609.8984,
-        "change_pct": 1.612,
+        "price": 59944.7305,
+        "change_pct": -2.703,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 346.43,
-        "change_pct": -0.121,
+        "price": 345.87,
+        "change_pct": -0.283,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 449.59,
-        "change_pct": -3.751,
+        "price": 450.0,
+        "change_pct": -3.663,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 138.215,
-        "change_pct": -8.205,
+        "price": 138.81,
+        "change_pct": -7.81,
         "low_52w": 125.53,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 253.84,
-        "change_pct": -1.909,
+        "price": 254.52,
+        "change_pct": -1.646,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 269.23,
-        "change_pct": 0.635,
+        "price": 269.48,
+        "change_pct": 0.729,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 201.22,
-        "change_pct": 0.109,
+        "price": 201.59,
+        "change_pct": 0.294,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 183.525,
-        "change_pct": -0.106,
+        "price": 183.4,
+        "change_pct": -0.174,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.422,
-        "change_pct": -0.089,
+        "price": 1.4234,
+        "change_pct": -0.274,
         "low_52w": 1.3492,
         "high_52w": 1.4365
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0834,
-        "change_pct": -0.091,
-        "low_52w": 1.0834,
+        "price": 1.0813,
+        "change_pct": -0.285,
+        "low_52w": 1.0813,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2993,
-        "change_pct": -0.186,
-        "low_52w": 1.2993,
+        "price": 1.2966,
+        "change_pct": -0.395,
+        "low_52w": 1.2966,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 160.63,
-        "change_pct": 0.032,
+        "price": 160.935,
+        "change_pct": 0.222,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3809.6001,
-        "change_pct": 1.026,
+        "price": 3820.1001,
+        "change_pct": 1.305,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 83.18,
-        "change_pct": -1.399,
+        "price": 83.07,
+        "change_pct": -1.529,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.557,
-        "change_pct": -2.788,
+        "price": 3.553,
+        "change_pct": -2.897,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.652,
-        "change_pct": 0.605,
+        "price": 5.6765,
+        "change_pct": 1.041,
         "low_52w": 5.2405,
         "high_52w": 6.8035
       }
@@ -255,38 +255,45 @@
       "time": "Latest"
     },
     {
-      "title": "Update: US Equity Indexes Retreat as OpenAI's Revenue Slowdown Rumors Sink Mega-Cap Technology",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-openai-204322395.html",
-      "publisher": "MT Newswires",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+      "publisher": "Investor's Business Daily",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "What Was Kymera Telling You Before Its Stock Ran?",
-      "link": "https://www.trefis.com/stock/kymr/articles/631392/what-was-kymera-telling-you-before-its-stock-ran/2026-12-04",
+      "title": "Is Guardant Health Stock Paying You Enough For The Swings?",
+      "link": "https://www.trefis.com/stock/gh/articles/631297/is-guardant-health-stock-paying-you-enough-for-the-swings/2026-12-04",
       "publisher": "Trefis",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The Santa Claus Rally Is Real, Sort of. Here's What the Pattern Actually Tells You.",
-      "link": "https://www.fool.com/investing/2026/12/04/the-santa-claus-rally-is-real-sort-of-here-s-what-the-pattern-actually-tells-you/",
-      "publisher": "Motley Fool",
+      "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html",
+      "publisher": "Simply Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "This Is a Sci-Fi Market. Brace for Impact.",
-      "link": "https://www.barrons.com/articles/ai-debt-stock-market-64ddae36?siteid=yhoof2&yptr=yahoo",
+      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
+      "link": "https://www.thestreet.com/investing/stocks/citigroup-2027-sp-500-target-fed-pivot",
+      "publisher": "TheStreet",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Review & Preview: Endless Volatility",
+      "link": "https://www.barrons.com/articles/stocks-today-review-preview-358ea16c?siteid=yhoof2&yptr=yahoo",
       "publisher": "Barrons.com",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Does SanDisk Stock's Big Year Change Anything?",
-      "link": "https://www.trefis.com/stock/sndk/articles/631364/does-sandisk-stock-s-big-year-change-anything/2026-12-04",
-      "publisher": "Trefis",
-      "related": "^GSPC",
+      "title": "TSX Closer: The Index Snaps a Seven-Session Rally as Technology, Base Metals and Energy Stocks Decline",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-snaps-seven-212117641.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -321,13 +328,6 @@
       "title": "TSX futures dip as AI security warnings spark haven flight; bank earnings in focus",
       "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-dip-ai-security-133011155.html",
       "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: Index Surges Above 35,000 As Healthcare, Technology and Financial Stocks Advance",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-surges-above-211759785.html",
-      "publisher": "MT Newswires",
       "related": "^GSPTSE",
       "time": "Latest"
     }
