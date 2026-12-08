@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-05T02:55:41.901036+00:00",
+  "updated_at": "2026-12-08T02:08:35.936647+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7297.0698,
-        "change_pct": -1.471,
+        "price": 7222.54,
+        "change_pct": -1.021,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24186.7793,
-        "change_pct": -2.366,
+        "price": 23826.0352,
+        "change_pct": -1.491,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 50760.7891,
-        "change_pct": -0.774,
+        "price": 50420.6094,
+        "change_pct": -0.67,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35458.8281,
-        "change_pct": -0.036,
+        "price": 35298.1211,
+        "change_pct": -0.453,
         "low_52w": 31170.0,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.96,
-        "change_pct": 0.038,
+        "price": 52.74,
+        "change_pct": -0.415,
         "low_52w": 46.15,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2772.9048,
-        "change_pct": -0.209,
+        "price": 2725.2556,
+        "change_pct": -1.719,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
@@ -61,8 +61,8 @@
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 59944.7305,
-        "change_pct": -2.703,
+        "price": 59098.2695,
+        "change_pct": -1.412,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -103,24 +103,24 @@
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 269.48,
-        "change_pct": 0.729,
+        "price": 268.07,
+        "change_pct": -0.523,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 201.59,
-        "change_pct": 0.294,
+        "price": 209.63,
+        "change_pct": 3.988,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 183.4,
-        "change_pct": -0.174,
+        "price": 180.95,
+        "change_pct": -1.336,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.218,
-        "change_pct": 0.119,
+        "price": 4.232,
+        "change_pct": 0.332,
         "low_52w": 3.507,
-        "high_52w": 4.218
+        "high_52w": 4.232
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.859,
-        "change_pct": -1.3,
+        "price": 4.837,
+        "change_pct": -0.453,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 5.022,
-        "change_pct": -1.064,
+        "price": 5.004,
+        "change_pct": -0.358,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.378,
-        "change_pct": -0.738,
+        "price": 5.366,
+        "change_pct": -0.223,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4234,
-        "change_pct": -0.274,
+        "price": 1.4263,
+        "change_pct": 0.231,
         "low_52w": 1.3492,
         "high_52w": 1.4365
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0813,
-        "change_pct": -0.285,
+        "price": 1.0868,
+        "change_pct": 0.433,
         "low_52w": 1.0813,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2966,
-        "change_pct": -0.395,
+        "price": 1.2987,
+        "change_pct": 0.014,
         "low_52w": 1.2966,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 160.935,
-        "change_pct": 0.222,
+        "price": 160.299,
+        "change_pct": -0.274,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3820.1001,
-        "change_pct": 1.305,
+        "price": 3810.3,
+        "change_pct": 0.714,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 83.07,
-        "change_pct": -1.529,
+        "price": 81.16,
+        "change_pct": -2.393,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.553,
-        "change_pct": -2.897,
+        "price": 3.502,
+        "change_pct": -2.288,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.6765,
-        "change_pct": 1.041,
+        "price": 5.63,
+        "change_pct": 0.932,
         "low_52w": 5.2405,
         "high_52w": 6.8035
       }
@@ -231,62 +231,76 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.218
+      "value": 4.232
     },
     {
       "term": "5Y",
-      "value": 4.859
+      "value": 4.837
     },
     {
       "term": "10Y",
-      "value": 5.022
+      "value": 5.004
     },
     {
       "term": "30Y",
-      "value": 5.378
+      "value": 5.366
     }
   ],
   "news": [
     {
-      "title": "Crypto needs a full cryptography overhaul within the next 5 months 'at best'",
-      "link": "https://finance.yahoo.com/video/crypto-needs-a-full-cryptography-overhaul-within-the-next-5-months-at-best-181937878.html",
-      "publisher": "Yahoo Finance Video",
+      "title": "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats’ 45.1%",
+      "link": "https://247wallst.com/investing/etf/2026/12/07/the-dividend-aristocrats-demand-25-straight-years-of-raises-schd-charges-0-06-and-returned-66-74-over-five-years-to-the-aristocrats-45-1/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
       "publisher": "Investor's Business Daily",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Is Guardant Health Stock Paying You Enough For The Swings?",
-      "link": "https://www.trefis.com/stock/gh/articles/631297/is-guardant-health-stock-paying-you-enough-for-the-swings/2026-12-04",
-      "publisher": "Trefis",
+      "title": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html",
+      "publisher": "Investing.com",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html",
-      "publisher": "Simply Wall St.",
+      "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+      "link": "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
-      "link": "https://www.thestreet.com/investing/stocks/citigroup-2027-sp-500-target-fed-pivot",
-      "publisher": "TheStreet",
+      "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc",
+      "publisher": "Stocktwits",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Review & Preview: Endless Volatility",
-      "link": "https://www.barrons.com/articles/stocks-today-review-preview-358ea16c?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
+      "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
+      "link": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-the-stocks-you-never-buy-can-be-among-your-biggest-investing-mistakes/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: Index Falls for Second Straight Session as Healthcare And Base Metal Stocks Drag",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-second-212404610.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX futures  rise on oil rebound; BoC rate call looms",
+      "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-rise-oil-rebound-132704984.html",
+      "publisher": "Investing.com",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -314,20 +328,6 @@
       "title": "TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html",
       "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "S&P/TSX Composite Index Edges up Mid-Morning As Base Metals And Utilities Rally",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-edges-154718117.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX futures dip as AI security warnings spark haven flight; bank earnings in focus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-dip-ai-security-133011155.html",
-      "publisher": "Investing.com",
       "related": "^GSPTSE",
       "time": "Latest"
     }
