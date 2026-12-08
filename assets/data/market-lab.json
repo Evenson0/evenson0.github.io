@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-08T02:08:35.936647+00:00",
+  "updated_at": "2026-12-08T23:35:48.521374+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7222.54,
-        "change_pct": -1.021,
+        "price": 7257.0801,
+        "change_pct": 0.478,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 23826.0352,
-        "change_pct": -1.491,
+        "price": 24026.1055,
+        "change_pct": 0.84,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 50420.6094,
-        "change_pct": -0.67,
+        "price": 50738.8008,
+        "change_pct": 0.631,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35298.1211,
-        "change_pct": -0.453,
+        "price": 35425.1094,
+        "change_pct": 0.36,
         "low_52w": 31170.0,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.74,
-        "change_pct": -0.415,
+        "price": 52.95,
+        "change_pct": 0.398,
         "low_52w": 46.15,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2725.2556,
-        "change_pct": -1.719,
+        "price": 2716.4946,
+        "change_pct": -0.322,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10976.2998,
-        "change_pct": 0.456,
+        "price": 10951.7402,
+        "change_pct": -0.229,
         "low_52w": 9642.0,
-        "high_52w": 10976.2998
+        "high_52w": 10976.9004
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 59098.2695,
-        "change_pct": -1.412,
+        "price": 59623.3594,
+        "change_pct": -0.536,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 345.87,
-        "change_pct": -0.283,
+        "price": 354.05,
+        "change_pct": 1.313,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 450.0,
-        "change_pct": -3.663,
+        "price": 476.88,
+        "change_pct": 3.993,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 138.81,
-        "change_pct": -7.81,
+        "price": 129.86,
+        "change_pct": -0.772,
         "low_52w": 125.53,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 254.52,
-        "change_pct": -1.646,
+        "price": 259.43,
+        "change_pct": 1.634,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 268.07,
-        "change_pct": -0.523,
+        "price": 269.97,
+        "change_pct": 0.709,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 209.63,
-        "change_pct": 3.988,
+        "price": 215.07,
+        "change_pct": 2.595,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 180.95,
-        "change_pct": -1.336,
+        "price": 178.13,
+        "change_pct": -1.558,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,16 +129,16 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.232,
-        "change_pct": 0.332,
+        "price": 4.247,
+        "change_pct": 0.354,
         "low_52w": 3.507,
-        "high_52w": 4.232
+        "high_52w": 4.247
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.837,
-        "change_pct": -0.453,
+        "price": 4.848,
+        "change_pct": 0.227,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
@@ -146,15 +146,15 @@
         "symbol": "^TNX",
         "name": "US 10-year yield",
         "price": 5.004,
-        "change_pct": -0.358,
+        "change_pct": 0.0,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.366,
-        "change_pct": -0.223,
+        "price": 5.367,
+        "change_pct": 0.019,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4263,
-        "change_pct": 0.231,
+        "price": 1.4251,
+        "change_pct": 0.148,
         "low_52w": 1.3492,
         "high_52w": 1.4365
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0868,
-        "change_pct": 0.433,
+        "price": 1.0866,
+        "change_pct": 0.411,
         "low_52w": 1.0813,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2987,
-        "change_pct": 0.014,
+        "price": 1.3014,
+        "change_pct": 0.219,
         "low_52w": 1.2966,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 160.299,
-        "change_pct": -0.274,
+        "price": 160.752,
+        "change_pct": 0.007,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3810.3,
-        "change_pct": 0.714,
+        "price": 3781.2,
+        "change_pct": -0.095,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 81.16,
-        "change_pct": -2.393,
+        "price": 82.15,
+        "change_pct": 0.686,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.502,
-        "change_pct": -2.288,
+        "price": 3.603,
+        "change_pct": 3.624,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.63,
-        "change_pct": 0.932,
+        "price": 5.569,
+        "change_pct": 1.828,
         "low_52w": 5.2405,
         "high_52w": 6.8035
       }
@@ -231,11 +231,11 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.232
+      "value": 4.247
     },
     {
       "term": "5Y",
-      "value": 4.837
+      "value": 4.848
     },
     {
       "term": "10Y",
@@ -243,50 +243,64 @@
     },
     {
       "term": "30Y",
-      "value": 5.366
+      "value": 5.367
     }
   ],
   "news": [
     {
-      "title": "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats’ 45.1%",
-      "link": "https://247wallst.com/investing/etf/2026/12/07/the-dividend-aristocrats-demand-25-straight-years-of-raises-schd-charges-0-06-and-returned-66-74-over-five-years-to-the-aristocrats-45-1/",
-      "publisher": "24/7 Wall St.",
+      "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html",
+      "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
+      "title": "Why investors should care about the 10-year yield",
+      "link": "https://finance.yahoo.com/video/why-investors-should-care-about-the-10-year-yield-154426470.html",
+      "publisher": "Yahoo Finance Video",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo",
       "publisher": "Investor's Business Daily",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html",
-      "publisher": "Investing.com",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-      "link": "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/",
+      "title": "Why SailPoint Stock Trounced the Market on Tuesday",
+      "link": "https://www.fool.com/investing/2026/12/08/why-sailpoint-stock-trounced-the-market-on-tuesday/",
       "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc",
-      "publisher": "Stocktwits",
+      "title": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-comcast-jumps-on-wolfe-research-upgrade-to-outperform/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
-      "link": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-the-stocks-you-never-buy-can-be-among-your-biggest-investing-mistakes/",
-      "publisher": "24/7 Wall St.",
+      "title": "Meet the Dividend Stock I'm Putting My Last $1,000 of 2026 Into",
+      "link": "https://www.fool.com/investing/2026/12/08/meet-the-dividend-stock-im-putting-my-last-1000-of-2026-into/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: The Index Rebounds as Technology Stocks Gain, Oil Prices Recover",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rebounds-technology-211829197.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX closes higher as investors brace for pivotal Bank of Canada rate decision",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-rises-tech-rebound-lifts-133113854.html",
+      "publisher": "Investing.com",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -313,20 +327,6 @@
     {
       "title": "S&P/TSX Composite Index Higher in Mid-Morning Trade as Telecommunications Shares Jump",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-higher-152907499.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX futures inch higher after mixed U.S., Canadian employment data",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-inch-higher-ahead-125812965.html",
-      "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html",
       "publisher": "MT Newswires",
       "related": "^GSPTSE",
       "time": "Latest"
