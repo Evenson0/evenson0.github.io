@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-11T05:55:41.566265+00:00",
+  "updated_at": "2026-12-12T05:54:40.745263+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7046.5698,
-        "change_pct": -2.914,
+        "price": 7066.1699,
+        "change_pct": 0.278,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 23334.3398,
-        "change_pct": -3.03,
+        "price": 23587.9609,
+        "change_pct": 1.087,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 49148.5898,
-        "change_pct": -3.127,
+        "price": 48993.8789,
+        "change_pct": -0.315,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34845.6992,
-        "change_pct": -2.336,
+        "price": 34712.0,
+        "change_pct": -0.384,
         "low_52w": 31250.0,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.07,
-        "change_pct": -2.198,
+        "price": 51.88,
+        "change_pct": -0.365,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2653.03,
-        "change_pct": -2.992,
+        "price": 2646.1599,
+        "change_pct": -0.259,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10877.2998,
-        "change_pct": -0.919,
+        "price": 10790.9004,
+        "change_pct": -0.794,
         "low_52w": 9649.0,
         "high_52w": 10978.2002
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 57797.5195,
-        "change_pct": -3.371,
+        "price": 57564.6094,
+        "change_pct": -3.761,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 341.43,
-        "change_pct": -3.077,
+        "price": 338.65,
+        "change_pct": -0.814,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 441.6,
-        "change_pct": -3.558,
+        "price": 439.91,
+        "change_pct": -0.383,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 125.57,
-        "change_pct": -5.459,
+        "price": 127.53,
+        "change_pct": 1.561,
         "low_52w": 125.53,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 249.89,
-        "change_pct": -2.974,
+        "price": 252.39,
+        "change_pct": 1.0,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 261.39,
-        "change_pct": -2.401,
+        "price": 262.36,
+        "change_pct": 0.371,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 210.91,
-        "change_pct": -4.184,
+        "price": 231.45,
+        "change_pct": 9.739,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 175.44,
-        "change_pct": -2.027,
+        "price": 175.41,
+        "change_pct": -0.017,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.24,
-        "change_pct": -0.071,
+        "price": 4.245,
+        "change_pct": 0.118,
         "low_52w": 3.507,
         "high_52w": 4.247
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.775,
-        "change_pct": -0.063,
+        "price": 4.734,
+        "change_pct": -0.859,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 4.929,
-        "change_pct": -0.162,
+        "price": 4.883,
+        "change_pct": -0.933,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.303,
-        "change_pct": -0.169,
+        "price": 5.267,
+        "change_pct": -0.679,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4404,
-        "change_pct": 0.798,
+        "price": 1.4382,
+        "change_pct": -0.173,
         "low_52w": 1.3492,
-        "high_52w": 1.4404
+        "high_52w": 1.4407
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0779,
-        "change_pct": -1.035,
-        "low_52w": 1.0779,
+        "price": 1.0762,
+        "change_pct": -1.195,
+        "low_52w": 1.0762,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2912,
-        "change_pct": -1.063,
-        "low_52w": 1.2912,
+        "price": 1.2908,
+        "change_pct": -1.093,
+        "low_52w": 1.2908,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.553,
-        "change_pct": 0.285,
+        "price": 161.56,
+        "change_pct": 0.289,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3669.2,
-        "change_pct": -2.045,
+        "price": 3743.7,
+        "change_pct": -0.056,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 79.44,
-        "change_pct": -3.016,
+        "price": 77.2,
+        "change_pct": -5.75,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 4.026,
-        "change_pct": 1.309,
+        "price": 3.971,
+        "change_pct": -0.075,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.48,
-        "change_pct": 0.091,
+        "price": 5.389,
+        "change_pct": -1.571,
         "low_52w": 5.2835,
         "high_52w": 6.8035
       }
@@ -231,103 +231,103 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.24
+      "value": 4.245
     },
     {
       "term": "5Y",
-      "value": 4.775
+      "value": 4.734
     },
     {
       "term": "10Y",
-      "value": 4.929
+      "value": 4.883
     },
     {
       "term": "30Y",
-      "value": 5.303
+      "value": 5.267
     }
   ],
   "news": [
     {
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-      "publisher": "Yahoo Finance",
+      "title": "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+      "link": "https://finance.yahoo.com/video/future-fed-rate-hike-fears-hit-dow-sp-500-and-nasdaq-151338825.html",
+      "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
-      "link": "https://finance.yahoo.com/technology/ai/articles/asian-chip-stocks-tumble-fresh-055042532.html",
+      "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+      "link": "https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "‘I Hope the Market Goes Down,’ Suze Orman Said 4 Days Before Stocks Fell Almost 3%. Here’s What Selling in the Last Panic Cost a 72-Year-Old With $600,000",
+      "link": "https://247wallst.com/investing/2026/12/11/i-hope-the-market-goes-down-suze-orman-said-4-days-before-stocks-fell-almost-3-heres-what-selling-in-the-last-panic-cost-a-72-year-old-with-600000/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Review & Preview: Baby Bounce",
+      "link": "https://www.barrons.com/articles/stocks-today-review-preview-f3a87f46?siteid=yhoof2&yptr=yahoo",
+      "publisher": "Barrons.com",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros",
+      "link": "https://www.barrons.com/articles/oil-prices-will-fall-but-gold-will-rise-says-this-commodities-team-cc02b74a?siteid=yhoof2&yptr=yahoo",
+      "publisher": "Barrons.com",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+      "publisher": "Investor's Business Daily",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "This TSX stock beat analysts’ estimates on data centre sales and may see 32% upside, analyst says",
+      "link": "https://financialpost.com/investing/tsx-stock-beat-analysts-estimates-may-see-32-upside/",
+      "publisher": "Financial Post",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: The Index Falls for a Second-Straight Session as Plunging Oil Prices Drag Energy Stocks Lower",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-second-212449443.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "Canadian households’ wealth dips to $19.5 trillion after steady gains this year",
+      "link": "https://financialpost.com/personal-finance/wealth/canadian-households-wealth-15-1-trillion-steady-gains/",
+      "publisher": "Financial Post",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "S&P/TSX Composite Index Extends Losses as Energy Sector Tumbles",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-extends-153022583.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX futures inch down amid oil price slump, central bank tightening worries",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-inch-down-amid-124609699.html",
       "publisher": "Investing.com",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
-      "link": "https://beincrypto.com/take-two-stock-gta-6-goty/",
-      "publisher": "BeInCrypto",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
-      "link": "https://beincrypto.com/kospi-sidecar-ai-funding-fed-fears/",
-      "publisher": "BeInCrypto",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/twilio-twlo-stock-dropped-driving-043043047.html",
-      "publisher": "Simply Wall St.",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html",
-      "publisher": "Benzinga",
-      "related": "^GSPC",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
       "title": "TSX Closer: the Index Tumbles 2.3% as Base Metals, Healthcare and Technology Stocks Lead Declines",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-tumbles-2-212556906.html",
       "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX tumbles more than 800 points as tech shares retreat and gold prices slide",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-drop-gold-slips-124416577.html",
-      "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: Index Rises to 3-Week High As Base Metals And Tech Stocks Advance",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-3-212148222.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX rises as energy and tech shares offset concerns over Bank of Canada rate hike",
-      "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-point-lower-ahead-124617799.html",
-      "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: The Index Rebounds as Technology Stocks Gain, Oil Prices Recover",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rebounds-technology-211829197.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX closes higher as investors brace for pivotal Bank of Canada rate decision",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-rises-tech-rebound-lifts-133113854.html",
-      "publisher": "Investing.com",
       "related": "^GSPTSE",
       "time": "Latest"
     }
