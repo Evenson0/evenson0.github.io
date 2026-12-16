@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:06:38.063154+00:00",
+  "updated_at": "2026-12-16T05:58:47.746665+00:00",
   "assets": {
     "Indices": [
       {
@@ -53,16 +53,16 @@
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10739.4004,
-        "change_pct": -0.17,
+        "price": 10757.7002,
+        "change_pct": -0.308,
         "low_52w": 9684.7998,
         "high_52w": 10978.2002
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 58198.2109,
-        "change_pct": -0.827,
+        "price": 58118.6016,
+        "change_pct": -0.963,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.263,
-        "change_pct": 0.424,
+        "price": 4.272,
+        "change_pct": 0.211,
         "low_52w": 3.507,
-        "high_52w": 4.263
+        "high_52w": 4.272
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.705,
-        "change_pct": -0.613,
+        "price": 4.673,
+        "change_pct": -0.68,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 4.859,
-        "change_pct": -0.491,
+        "price": 4.839,
+        "change_pct": -0.412,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.242,
-        "change_pct": -0.475,
+        "price": 5.243,
+        "change_pct": 0.019,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.443,
-        "change_pct": 0.352,
+        "price": 1.4446,
+        "change_pct": 0.136,
         "low_52w": 1.3492,
-        "high_52w": 1.443
+        "high_52w": 1.4446
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
         "price": 1.0743,
-        "change_pct": -0.385,
+        "change_pct": 0.002,
         "low_52w": 1.0743,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2842,
-        "change_pct": -0.586,
-        "low_52w": 1.2842,
+        "price": 1.2814,
+        "change_pct": -0.267,
+        "low_52w": 1.2814,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.859,
-        "change_pct": 0.278,
+        "price": 161.976,
+        "change_pct": 0.132,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3724.7,
-        "change_pct": 0.951,
+        "price": 3703.5,
+        "change_pct": -0.926,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 77.07,
-        "change_pct": -0.58,
+        "price": 76.37,
+        "change_pct": 0.381,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.882,
-        "change_pct": -1.447,
+        "price": 3.895,
+        "change_pct": 1.116,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.3125,
-        "change_pct": 1.48,
+        "price": 5.3345,
+        "change_pct": 1.735,
         "low_52w": 5.235,
         "high_52w": 6.8035
       }
@@ -231,62 +231,76 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.263
+      "value": 4.272
     },
     {
       "term": "5Y",
-      "value": 4.705
+      "value": 4.673
     },
     {
       "term": "10Y",
-      "value": 4.859
+      "value": 4.839
     },
     {
       "term": "30Y",
-      "value": 5.242
+      "value": 5.243
     }
   ],
   "news": [
     {
-      "title": "The stock market is pricing in an earnings collapse that may never come",
-      "link": "https://finance.yahoo.com/markets/article/the-stock-market-is-pricing-in-an-earnings-collapse-that-may-never-come-223047403.html",
-      "publisher": "Yahoo Finance",
+      "title": "Have strategists been overly bearish since the 2008 financial crisis?",
+      "link": "https://finance.yahoo.com/video/have-strategists-been-overly-bearish-since-the-2008-financial-crisis-175902655.html",
+      "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-      "publisher": "Yahoo Finance",
+      "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
+      "link": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html",
+      "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
-      "link": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
+      "title": "JPMorgan, Jefferies slash 2027 S&P 500 targets: Here's why",
+      "link": "https://finance.yahoo.com/video/jpmorgan-jefferies-slash-2027-sp-500-targets-heres-why-151353223.html",
+      "publisher": "Yahoo Finance Video",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "The Stock Market Has Taken 3 Big Hits in 5 Weeks. Here’s What History Says Could Happen in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/15/the-stock-market-has-taken-3-big-hits-in-5-weeks-here-s-what-history-says-could-happen-in-2027/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9",
+      "publisher": "Stocktwits",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
+      "link": "https://247wallst.com/personal-finance/2026/12/15/at-61-she-put-200000-into-gold-five-years-later-the-66-year-old-retiree-has-about-409000-about-89000-more-than-an-sp-500-fund-made/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: Index Falls for Fourth Straight Session as Lower Oil Prices Weigh on Energy Stocks",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-fourth-212428951.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX closes lower as U.S. core inflation data, falling oil weigh on markets",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-edge-gold-firms-131809578.html",
       "publisher": "Investing.com",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Cheap Stocks, Nervous Market, Big Opportunity: Where to Put $10,000 Before 2027",
-      "link": "https://www.fool.com/investing/2026/12/15/cheap-stocks-nervous-market-big-opportunity-where-to-put-10000-before-2027/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Factbox-Major brokerages expect S&P 500 index to extend gains in 2027",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/factbox-major-brokerages-expect-p-093505993.html",
-      "publisher": "Reuters",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "The Stock Market Is on Track to Do Something This Quarter That Happened in Only 4 Others in the Last 23 Years. History Says What Happened Next.",
-      "link": "https://www.fool.com/investing/2026/12/15/the-stock-market-is-on-track-to-do-something-this-quarter-that-happened-in-only-4-others-in-the-last-23-years-history-says-what-happened-next/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -313,20 +327,6 @@
     {
       "title": "This TSX stock beat analysts’ estimates on data centre sales and may see 32% upside, analyst says",
       "link": "https://financialpost.com/investing/tsx-stock-beat-analysts-estimates-may-see-32-upside/",
-      "publisher": "Financial Post",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: The Index Falls for a Second-Straight Session as Plunging Oil Prices Drag Energy Stocks Lower",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-second-212449443.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "Canadian households’ wealth dips to $19.5 trillion after steady gains this year",
-      "link": "https://financialpost.com/personal-finance/wealth/canadian-households-wealth-15-1-trillion-steady-gains/",
       "publisher": "Financial Post",
       "related": "^GSPTSE",
       "time": "Latest"
