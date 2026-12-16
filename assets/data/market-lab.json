@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-16T05:58:47.746665+00:00",
+  "updated_at": "2026-12-16T21:08:09.661091+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 6984.5801,
-        "change_pct": -1.155,
+        "price": 6974.0801,
+        "change_pct": 1.17,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 23308.75,
-        "change_pct": -1.184,
+        "price": 23448.498,
+        "change_pct": 1.48,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 48499.5508,
-        "change_pct": -1.009,
+        "price": 47916.4219,
+        "change_pct": 0.425,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34394.0,
-        "change_pct": -0.916,
+        "price": 34241.1016,
+        "change_pct": 0.059,
         "low_52w": 31250.0,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 51.42,
-        "change_pct": -0.887,
+        "price": 51.21,
+        "change_pct": 0.039,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2620.5801,
-        "change_pct": -0.967,
+        "price": 2607.0647,
+        "change_pct": 0.832,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10757.7002,
-        "change_pct": -0.308,
+        "price": 10496.6104,
+        "change_pct": -1.021,
         "low_52w": 9684.7998,
         "high_52w": 10978.2002
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 58118.6016,
-        "change_pct": -0.963,
+        "price": 58198.2109,
+        "change_pct": -0.827,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 332.67,
-        "change_pct": -1.766,
+        "price": 326.57,
+        "change_pct": -0.339,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 428.19,
-        "change_pct": -2.664,
+        "price": 422.29,
+        "change_pct": 0.002,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 123.62,
-        "change_pct": -3.066,
-        "low_52w": 123.62,
+        "price": 123.28,
+        "change_pct": 3.405,
+        "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 253.28,
-        "change_pct": 0.353,
+        "price": 250.29,
+        "change_pct": -0.231,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 257.42,
-        "change_pct": -1.883,
+        "price": 257.11,
+        "change_pct": 0.418,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 236.81,
-        "change_pct": 2.316,
+        "price": 243.73,
+        "change_pct": 0.313,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 173.7,
-        "change_pct": -0.975,
+        "price": 168.6,
+        "change_pct": -1.645,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.272,
-        "change_pct": 0.211,
+        "price": 4.275,
+        "change_pct": 0.07,
         "low_52w": 3.507,
-        "high_52w": 4.272
+        "high_52w": 4.275
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.673,
-        "change_pct": -0.68,
+        "price": 4.725,
+        "change_pct": 1.113,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 4.839,
-        "change_pct": -0.412,
+        "price": 4.895,
+        "change_pct": 1.157,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.243,
-        "change_pct": 0.019,
+        "price": 5.298,
+        "change_pct": 1.049,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4446,
-        "change_pct": 0.136,
+        "price": 1.4478,
+        "change_pct": 0.352,
         "low_52w": 1.3492,
-        "high_52w": 1.4446
+        "high_52w": 1.4478
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0743,
-        "change_pct": 0.002,
-        "low_52w": 1.0743,
+        "price": 1.0671,
+        "change_pct": -0.67,
+        "low_52w": 1.0671,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2814,
-        "change_pct": -0.267,
-        "low_52w": 1.2814,
+        "price": 1.2759,
+        "change_pct": -0.698,
+        "low_52w": 1.2759,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.976,
-        "change_pct": 0.132,
+        "price": 162.201,
+        "change_pct": 0.271,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3703.5,
-        "change_pct": -0.926,
+        "price": 3676.5,
+        "change_pct": -1.648,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 76.37,
-        "change_pct": 0.381,
+        "price": 78.88,
+        "change_pct": 3.68,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.895,
-        "change_pct": 1.116,
+        "price": 3.925,
+        "change_pct": 1.895,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.3345,
-        "change_pct": 1.735,
+        "price": 5.339,
+        "change_pct": 1.821,
         "low_52w": 5.235,
         "high_52w": 6.8035
       }
@@ -231,62 +231,69 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.272
+      "value": 4.275
     },
     {
       "term": "5Y",
-      "value": 4.673
+      "value": 4.725
     },
     {
       "term": "10Y",
-      "value": 4.839
+      "value": 4.895
     },
     {
       "term": "30Y",
-      "value": 5.243
+      "value": 5.298
     }
   ],
   "news": [
     {
-      "title": "Have strategists been overly bearish since the 2008 financial crisis?",
-      "link": "https://finance.yahoo.com/video/have-strategists-been-overly-bearish-since-the-2008-financial-crisis-175902655.html",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
+      "publisher": "Yahoo Finance",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Wall Street's December nightmare: What investors should do next",
+      "link": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html",
       "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
-      "link": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html",
+      "title": "Stocks could stay under pressure until the Fed sends a critical signal",
+      "link": "https://finance.yahoo.com/markets/article/stocks-could-stay-under-pressure-until-the-fed-sends-a-critical-signal-114638176.html",
+      "publisher": "Yahoo Finance",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
+      "publisher": "Yahoo Finance",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Dow erases 2026 gains: Can a Santa Claus rally save the year?",
+      "link": "https://finance.yahoo.com/video/dow-erases-2026-gains-can-a-santa-claus-rally-save-the-year-135940037.html",
       "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "JPMorgan, Jefferies slash 2027 S&P 500 targets: Here's why",
-      "link": "https://finance.yahoo.com/video/jpmorgan-jefferies-slash-2027-sp-500-targets-heres-why-151353223.html",
-      "publisher": "Yahoo Finance Video",
+      "title": "Wall Street is sending mixed messages of alarming doom and massive gains",
+      "link": "https://finance.yahoo.com/markets/article/wall-street-is-sending-mixed-messages-of-alarming-doom-and-massive-gains-110000721.html",
+      "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The Stock Market Has Taken 3 Big Hits in 5 Weeks. Here’s What History Says Could Happen in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/15/the-stock-market-has-taken-3-big-hits-in-5-weeks-here-s-what-history-says-could-happen-in-2027/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9",
-      "publisher": "Stocktwits",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
-      "link": "https://247wallst.com/personal-finance/2026/12/15/at-61-she-put-200000-into-gold-five-years-later-the-66-year-old-retiree-has-about-409000-about-89000-more-than-an-sp-500-fund-made/",
-      "publisher": "24/7 Wall St.",
-      "related": "^GSPC",
+      "title": "TSX opens lower as gold price drop offsets oil gains",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-inch-lower-amid-125209927.html",
+      "publisher": "Investing.com",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -321,13 +328,6 @@
       "title": "TSX closes red as tech rebound stifled, Fed rate fears overshadow soft Canada CPI",
       "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-muted-amid-cautious-125809897.html",
       "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "This TSX stock beat analysts’ estimates on data centre sales and may see 32% upside, analyst says",
-      "link": "https://financialpost.com/investing/tsx-stock-beat-analysts-estimates-may-see-32-upside/",
-      "publisher": "Financial Post",
       "related": "^GSPTSE",
       "time": "Latest"
     }
