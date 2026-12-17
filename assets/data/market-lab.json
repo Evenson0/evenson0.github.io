@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-17T17:56:49.112325+00:00",
+  "updated_at": "2026-12-17T22:09:25.740641+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7174.75,
-        "change_pct": 2.877,
+        "price": 7196.6001,
+        "change_pct": 3.191,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24330.2207,
-        "change_pct": 3.76,
+        "price": 24420.1758,
+        "change_pct": 4.144,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 48887.7188,
-        "change_pct": 2.027,
+        "price": 48973.7891,
+        "change_pct": 2.207,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34584.1094,
-        "change_pct": 1.002,
+        "price": 34530.0898,
+        "change_pct": 0.844,
         "low_52w": 31250.0,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 51.66,
-        "change_pct": 0.879,
+        "price": 51.62,
+        "change_pct": 0.801,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2664.0142,
-        "change_pct": 2.196,
+        "price": 2667.8628,
+        "change_pct": 2.344,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 329.37,
-        "change_pct": 0.857,
+        "price": 328.73,
+        "change_pct": 0.661,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 440.3,
-        "change_pct": 4.265,
+        "price": 439.2,
+        "change_pct": 4.004,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 136.285,
-        "change_pct": 10.549,
+        "price": 137.77,
+        "change_pct": 11.754,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 259.69,
-        "change_pct": 3.756,
+        "price": 259.43,
+        "change_pct": 3.652,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 259.1,
-        "change_pct": 0.774,
+        "price": 257.67,
+        "change_pct": 0.218,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 240.04,
-        "change_pct": -1.514,
+        "price": 240.17,
+        "change_pct": -1.461,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 168.91,
-        "change_pct": 0.184,
+        "price": 170.38,
+        "change_pct": 1.056,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.285,
-        "change_pct": 0.234,
+        "price": 4.28,
+        "change_pct": 0.117,
         "low_52w": 3.507,
-        "high_52w": 4.285
+        "high_52w": 4.28
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.814,
-        "change_pct": 1.884,
+        "price": 4.805,
+        "change_pct": 1.693,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 4.979,
-        "change_pct": 1.716,
+        "price": 4.971,
+        "change_pct": 1.553,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.367,
-        "change_pct": 1.302,
+        "price": 5.364,
+        "change_pct": 1.246,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4449,
-        "change_pct": 0.175,
+        "price": 1.444,
+        "change_pct": 0.114,
         "low_52w": 1.3492,
-        "high_52w": 1.4449
+        "high_52w": 1.444
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0717,
-        "change_pct": -0.397,
-        "low_52w": 1.0717,
+        "price": 1.073,
+        "change_pct": -0.279,
+        "low_52w": 1.073,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2772,
-        "change_pct": -0.536,
-        "low_52w": 1.2772,
+        "price": 1.2791,
+        "change_pct": -0.385,
+        "low_52w": 1.2791,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.545,
-        "change_pct": -0.153,
+        "price": 161.527,
+        "change_pct": -0.164,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3725.7,
-        "change_pct": 2.388,
+        "price": 3714.7,
+        "change_pct": 2.086,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 80.61,
-        "change_pct": 2.898,
+        "price": 80.63,
+        "change_pct": 2.923,
         "low_52w": 55.94,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.629,
-        "change_pct": -6.877,
+        "price": 3.628,
+        "change_pct": -6.903,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.4805,
-        "change_pct": 4.94,
+        "price": 5.487,
+        "change_pct": 5.065,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -231,29 +231,22 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.285
+      "value": 4.28
     },
     {
       "term": "5Y",
-      "value": 4.814
+      "value": 4.805
     },
     {
       "term": "10Y",
-      "value": 4.979
+      "value": 4.971
     },
     {
       "term": "30Y",
-      "value": 5.367
+      "value": 5.364
     }
   ],
   "news": [
-    {
-      "title": "Stock market today: Nasdaq surges over 3%, Dow and S&P 500 rally as tech stocks gallop higher",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
     {
       "title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day",
       "link": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html",
@@ -262,31 +255,52 @@
       "time": "Latest"
     },
     {
-      "title": "Update: US Equity Indexes Jump as Chipmakers Rebound Second Day Amid Thin Trading Volumes",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-chipmakers-174351759.html",
+      "title": "Trading Day: Nvidia supercharges Wall Street surge",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html",
+      "publisher": "Reuters",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
+      "publisher": "Investor's Business Daily",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+      "publisher": "Investor's Business Daily",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+      "link": "https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html",
+      "publisher": "Reuters",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "How major US stock indexes fared Thursday 12/17/2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+      "publisher": "Associated Press",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: Index Jumps Nearly 290 Points as Base Metals Lead Gains",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-jumps-nearly-212405135.html",
       "publisher": "MT Newswires",
-      "related": "^GSPC",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
-      "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Why Bitcoin Is Up Today",
-      "link": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Why Advanced Micro Devices Just Jumped Again",
-      "link": "https://www.fool.com/investing/2026/12/17/why-advanced-micro-devices-just-jumped-again/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
+      "title": "Canadian yields surge as traders dump bonds and flock to stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html",
+      "publisher": "Investing.com",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -313,20 +327,6 @@
     {
       "title": "TSX Closer: Index Nudges Higher As Technology And Base Metal Stocks Lead Gains",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-nudges-higher-212340424.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX closes higher as oil price rise offsets gold drop",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-inch-lower-amid-125209927.html",
-      "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: Index Falls for Fourth Straight Session as Lower Oil Prices Weigh on Energy Stocks",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-fourth-212428951.html",
       "publisher": "MT Newswires",
       "related": "^GSPTSE",
       "time": "Latest"
