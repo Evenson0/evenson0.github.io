@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:08:09.661091+00:00",
+  "updated_at": "2026-12-17T01:47:54.232183+00:00",
   "assets": {
     "Indices": [
       {
@@ -45,24 +45,24 @@
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2607.0647,
-        "change_pct": 0.832,
+        "price": 2606.771,
+        "change_pct": 0.821,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10496.6104,
-        "change_pct": -1.021,
+        "price": 10604.9004,
+        "change_pct": -1.42,
         "low_52w": 9684.7998,
         "high_52w": 10978.2002
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 58198.2109,
-        "change_pct": -0.827,
+        "price": 59121.0781,
+        "change_pct": 1.586,
         "low_52w": 49001.5,
         "high_52w": 72366.3438
       }
@@ -71,32 +71,32 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 326.57,
-        "change_pct": -0.339,
+        "price": 327.68,
+        "change_pct": -1.5,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 422.29,
-        "change_pct": 0.002,
+        "price": 422.28,
+        "change_pct": -1.38,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 123.28,
-        "change_pct": 3.405,
+        "price": 119.22,
+        "change_pct": -3.559,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 250.29,
-        "change_pct": -0.231,
+        "price": 250.87,
+        "change_pct": -0.952,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4478,
-        "change_pct": 0.352,
+        "price": 1.4476,
+        "change_pct": 0.363,
         "low_52w": 1.3492,
-        "high_52w": 1.4478
+        "high_52w": 1.4476
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0671,
-        "change_pct": -0.67,
-        "low_52w": 1.0671,
+        "price": 1.068,
+        "change_pct": -0.737,
+        "low_52w": 1.068,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2759,
-        "change_pct": -0.698,
-        "low_52w": 1.2759,
+        "price": 1.2766,
+        "change_pct": -0.582,
+        "low_52w": 1.2766,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 162.201,
-        "change_pct": 0.271,
+        "price": 162.043,
+        "change_pct": 0.155,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3676.5,
-        "change_pct": -1.648,
+        "price": 3691.2,
+        "change_pct": -1.255,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 78.88,
-        "change_pct": 3.68,
+        "price": 79.1,
+        "change_pct": 3.97,
         "low_52w": 55.27,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.925,
-        "change_pct": 1.895,
+        "price": 3.933,
+        "change_pct": 2.103,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.339,
-        "change_pct": 1.821,
+        "price": 5.417,
+        "change_pct": 3.309,
         "low_52w": 5.235,
         "high_52w": 6.8035
       }
@@ -248,23 +248,9 @@
   ],
   "news": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
       "title": "Wall Street's December nightmare: What investors should do next",
       "link": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html",
       "publisher": "Yahoo Finance Video",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Stocks could stay under pressure until the Fed sends a critical signal",
-      "link": "https://finance.yahoo.com/markets/article/stocks-could-stay-under-pressure-until-the-fed-sends-a-critical-signal-114638176.html",
-      "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
@@ -283,14 +269,35 @@
       "time": "Latest"
     },
     {
-      "title": "Wall Street is sending mixed messages of alarming doom and massive gains",
-      "link": "https://finance.yahoo.com/markets/article/wall-street-is-sending-mixed-messages-of-alarming-doom-and-massive-gains-110000721.html",
-      "publisher": "Yahoo Finance",
+      "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
+      "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "TSX opens lower as gold price drop offsets oil gains",
+      "title": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
+      "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: Index Nudges Higher As Technology And Base Metal Stocks Lead Gains",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-nudges-higher-212340424.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX closes higher as oil price rise offsets gold drop",
       "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-inch-lower-amid-125209927.html",
       "publisher": "Investing.com",
       "related": "^GSPTSE",
@@ -321,13 +328,6 @@
       "title": "S&P/TSX Composite Index Flat in Choppy Trade Mid-Morning, Base Metals Shares Post Biggest Losses",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-flat-153453349.html",
       "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX closes red as tech rebound stifled, Fed rate fears overshadow soft Canada CPI",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-muted-amid-cautious-125809897.html",
-      "publisher": "Investing.com",
       "related": "^GSPTSE",
       "time": "Latest"
     }
