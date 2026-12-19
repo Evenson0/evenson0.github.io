@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:19:15.552242+00:00",
+  "updated_at": "2026-12-19T00:54:39.946435+00:00",
   "assets": {
     "Indices": [
       {
@@ -45,7 +45,7 @@
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2687.1704,
+        "price": 2687.1677,
         "change_pct": 0.724,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
@@ -53,8 +53,8 @@
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10684.8398,
-        "change_pct": 0.836,
+        "price": 10596.2998,
+        "change_pct": 0.95,
         "low_52w": 9837.7998,
         "high_52w": 10978.2002
       },
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4414,
-        "change_pct": -0.461,
+        "price": 1.4422,
+        "change_pct": -0.112,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0672,
-        "change_pct": 0.006,
+        "price": 1.0731,
+        "change_pct": 0.553,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2775,
-        "change_pct": 0.116,
+        "price": 1.2792,
+        "change_pct": 0.249,
         "low_52w": 1.276,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.809,
-        "change_pct": -0.207,
+        "price": 161.496,
+        "change_pct": -0.4,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3671.0,
-        "change_pct": -1.703,
+        "price": 3675.1001,
+        "change_pct": -1.593,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 80.99,
-        "change_pct": -0.638,
+        "price": 81.05,
+        "change_pct": -0.564,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.572,
-        "change_pct": -0.97,
+        "price": 3.571,
+        "change_pct": -0.998,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.459,
-        "change_pct": 0.878,
+        "price": 5.4665,
+        "change_pct": 1.016,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -248,45 +248,59 @@
   ],
   "news": [
     {
-      "title": "The stock market just staged a monster rally. Don't believe the hype.",
-      "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
-      "publisher": "Yahoo Finance",
+      "title": "Markets close out a roller-coaster week as chip stocks rebound",
+      "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
+      "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-      "publisher": "Yahoo Finance",
+      "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u",
+      "publisher": "Stocktwits",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "What Did Heico's Quarter Change For Its Stock?",
-      "link": "https://www.trefis.com/stock/hei/articles/636874/what-did-heico-s-quarter-change-for-its-stock/2026-12-18",
-      "publisher": "Trefis",
+      "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+      "link": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
+      "publisher": "NY Post",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Update: US Equity Indexes Rise as Software Heavyweights Boost Big Tech",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-software-205609138.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Rigetti Computing Stock Is Skyrocketing Today",
-      "link": "https://www.fool.com/investing/2026/12/18/rigetti-computing-stock-is-skyrocketing-today/",
+      "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
       "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "What Changed For Monolithic Power Stock, And What Didn't?",
-      "link": "https://www.trefis.com/stock/mpwr/articles/636871/what-changed-for-monolithic-power-stock-and-what-didn-t/2026-12-18",
-      "publisher": "Trefis",
+      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
+      "link": "https://financialpost.com/investing/tsx-stock-75-upside-despite-rocky-run/",
+      "publisher": "Financial Post",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: The Index Jumps 249 Points as Energy, Telecom and Technology Stocks Advance",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-jumps-249-211821698.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -297,7 +311,7 @@
       "time": "Latest"
     },
     {
-      "title": "Canadian stocks trade higher amid hopes for year-end rally",
+      "title": "Canadian stocks close higher amid hopes for year-end rally",
       "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stocks-extend-gains-amid-124813472.html",
       "publisher": "Investing.com",
       "related": "^GSPTSE",
@@ -313,20 +327,6 @@
     {
       "title": "TSX Closer: Index Jumps Nearly 290 Points as Base Metals Lead Gains",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-jumps-nearly-212405135.html",
-      "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "Canadian yields surge as traders dump bonds and flock to stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html",
-      "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "S&P/TSX Composite Index Rises Mid-Morning Thursday As Commodities Jump",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-rises-155005115.html",
       "publisher": "MT Newswires",
       "related": "^GSPTSE",
       "time": "Latest"
