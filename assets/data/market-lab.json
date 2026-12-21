@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-19T00:54:39.946435+00:00",
+  "updated_at": "2026-12-21T21:06:36.540812+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7301.3301,
-        "change_pct": 1.455,
+        "price": 7349.1602,
+        "change_pct": 0.655,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24888.1797,
-        "change_pct": 1.916,
+        "price": 25017.2832,
+        "change_pct": 0.519,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 49574.6289,
-        "change_pct": 1.227,
+        "price": 49799.8281,
+        "change_pct": 0.454,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34779.3086,
-        "change_pct": 0.722,
+        "price": 34956.5586,
+        "change_pct": 0.51,
         "low_52w": 31317.4004,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.0,
-        "change_pct": 0.736,
+        "price": 52.24,
+        "change_pct": 0.462,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2687.1677,
-        "change_pct": 0.724,
+        "price": 2692.3975,
+        "change_pct": 0.195,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10596.2998,
-        "change_pct": 0.95,
-        "low_52w": 9837.7998,
+        "price": 10753.4502,
+        "change_pct": 0.643,
+        "low_52w": 9866.0,
         "high_52w": 10978.2002
       },
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 59765.9609,
-        "change_pct": 2.986,
-        "low_52w": 49001.5,
+        "price": 60482.3516,
+        "change_pct": 1.199,
+        "low_52w": 50339.4805,
         "high_52w": 72366.3438
       }
     ],
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 337.76,
-        "change_pct": 2.747,
+        "price": 342.01,
+        "change_pct": 1.258,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 452.15,
-        "change_pct": 2.949,
+        "price": 458.76,
+        "change_pct": 1.462,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 141.22,
-        "change_pct": 2.504,
+        "price": 141.44,
+        "change_pct": 0.156,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 264.38,
-        "change_pct": 1.908,
+        "price": 269.62,
+        "change_pct": 1.982,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 258.03,
-        "change_pct": 0.14,
+        "price": 259.02,
+        "change_pct": 0.384,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 239.01,
-        "change_pct": -0.483,
+        "price": 249.51,
+        "change_pct": 4.393,
         "low_52w": 130.71,
         "high_52w": 252.53
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 171.37,
-        "change_pct": 0.581,
+        "price": 172.97,
+        "change_pct": 0.934,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.29,
-        "change_pct": 0.234,
+        "price": 4.303,
+        "change_pct": 0.303,
         "low_52w": 3.507,
-        "high_52w": 4.29
+        "high_52w": 4.303
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.818,
-        "change_pct": 0.271,
+        "price": 4.854,
+        "change_pct": 0.747,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 4.979,
-        "change_pct": 0.161,
+        "price": 5.01,
+        "change_pct": 0.623,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.372,
-        "change_pct": 0.149,
+        "price": 5.399,
+        "change_pct": 0.503,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4422,
-        "change_pct": -0.112,
+        "price": 1.4376,
+        "change_pct": -0.431,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0731,
-        "change_pct": 0.553,
+        "price": 1.0699,
+        "change_pct": -0.298,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2792,
-        "change_pct": 0.249,
+        "price": 1.277,
+        "change_pct": -0.174,
         "low_52w": 1.276,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.496,
-        "change_pct": -0.4,
+        "price": 161.724,
+        "change_pct": 0.141,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3675.1001,
-        "change_pct": -1.593,
+        "price": 3634.8,
+        "change_pct": -1.172,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 81.05,
-        "change_pct": -0.564,
+        "price": 81.74,
+        "change_pct": 0.603,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.571,
-        "change_pct": -0.998,
+        "price": 3.486,
+        "change_pct": -2.38,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.4665,
-        "change_pct": 1.016,
+        "price": 5.493,
+        "change_pct": 2.043,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -231,62 +231,76 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.29
+      "value": 4.303
     },
     {
       "term": "5Y",
-      "value": 4.818
+      "value": 4.854
     },
     {
       "term": "10Y",
-      "value": 4.979
+      "value": 5.01
     },
     {
       "term": "30Y",
-      "value": 5.372
+      "value": 5.399
     }
   ],
   "news": [
     {
-      "title": "Markets close out a roller-coaster week as chip stocks rebound",
-      "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
-      "publisher": "Yahoo Finance Video",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
+      "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks",
-      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u",
-      "publisher": "Stocktwits",
+      "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
+      "link": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
+      "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
-      "link": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
-      "publisher": "NY Post",
+      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+      "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
+      "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
+      "title": "Santa Skipped The S&P 500 Three Years Running",
+      "link": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21",
+      "publisher": "Trefis",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
+      "link": "https://www.fool.com/investing/2026/12/21/sundar-pichai-alphabet-hit-with-usd1-billion-ftc-penalty-shareholders-worried/",
       "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/",
-      "publisher": "Motley Fool",
+      "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
+      "link": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
+      "publisher": "Trefis",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
+      "title": "TSX rises despite gold slump as investors await U.S. inflation data",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-advance-amid-metals-143610435.html",
+      "publisher": "Investing.com",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "5 winners and 5 losers that helped or hurt your portfolio in 2026",
+      "link": "https://financialpost.com/investing/5-winners-losers-helped-hurt-portfolio-2026/",
+      "publisher": "Financial Post",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -314,20 +328,6 @@
       "title": "Canadian stocks close higher amid hopes for year-end rally",
       "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stocks-extend-gains-amid-124813472.html",
       "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "What stock market valuations signal for the next 10 years",
-      "link": "https://financialpost.com/investing/what-stock-market-valuations-signal-for-the-next-10-years/",
-      "publisher": "Financial Post",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX Closer: Index Jumps Nearly 290 Points as Base Metals Lead Gains",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-jumps-nearly-212405135.html",
-      "publisher": "MT Newswires",
       "related": "^GSPTSE",
       "time": "Latest"
     }
