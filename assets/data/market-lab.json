@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:06:36.540812+00:00",
+  "updated_at": "2026-12-22T02:42:06.178066+00:00",
   "assets": {
     "Indices": [
       {
@@ -45,15 +45,15 @@
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2692.3975,
-        "change_pct": 0.195,
+        "price": 2695.6587,
+        "change_pct": 0.316,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10753.4502,
+        "price": 10753.5,
         "change_pct": 0.643,
         "low_52w": 9866.0,
         "high_52w": 10978.2002
@@ -61,8 +61,8 @@
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 60482.3516,
-        "change_pct": 1.199,
+        "price": 61507.75,
+        "change_pct": 0.112,
         "low_52w": 50339.4805,
         "high_52w": 72366.3438
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4376,
-        "change_pct": -0.431,
+        "price": 1.4377,
+        "change_pct": -0.309,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0699,
-        "change_pct": -0.298,
+        "price": 1.0692,
+        "change_pct": 0.105,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.277,
-        "change_pct": -0.174,
-        "low_52w": 1.276,
+        "price": 1.2756,
+        "change_pct": -0.216,
+        "low_52w": 1.2756,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.724,
-        "change_pct": 0.141,
+        "price": 161.748,
+        "change_pct": 0.035,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3634.8,
-        "change_pct": -1.172,
+        "price": 3634.7,
+        "change_pct": -1.175,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 81.74,
-        "change_pct": 0.603,
+        "price": 81.57,
+        "change_pct": 0.394,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.486,
-        "change_pct": -2.38,
+        "price": 3.506,
+        "change_pct": -1.82,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.493,
-        "change_pct": 2.043,
+        "price": 5.5005,
+        "change_pct": 2.183,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -255,42 +255,49 @@
       "time": "Latest"
     },
     {
-      "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
-      "link": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-      "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Santa Skipped The S&P 500 Three Years Running",
-      "link": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21",
-      "publisher": "Trefis",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
-      "link": "https://www.fool.com/investing/2026/12/21/sundar-pichai-alphabet-hit-with-usd1-billion-ftc-penalty-shareholders-worried/",
+      "title": "History Says This Simple Investing Strategy Is the Best Way to Survive a Bear Market or Recession",
+      "link": "https://www.fool.com/investing/2026/12/21/history-says-this-simple-investing-strategy-best-way-survive-bear-market-recession/",
       "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
-      "link": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
-      "publisher": "Trefis",
+      "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+      "link": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "TSX rises despite gold slump as investors await U.S. inflation data",
+      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
+      "link": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Why Roblox Stock Crushed the Market on Monday",
+      "link": "https://www.fool.com/investing/2026/12/21/why-roblox-stock-crushed-the-market-on-monday/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-003856886.html",
+      "publisher": "Investing.com",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX Closer: The Index Climbs 0.5% as Energy and Industrials Lead Gains",
+      "link": "https://finance.yahoo.com/economy/articles/tsx-closer-index-climbs-0-212109214.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX closes green despite gold slump as investors await U.S. inflation data",
       "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-advance-amid-metals-143610435.html",
       "publisher": "Investing.com",
       "related": "^GSPTSE",
@@ -321,13 +328,6 @@
       "title": "S&P/TSX Composite Index Jumps in Mid-Morning Trade, Led by Information Technology And Energy Shares",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-jumps-154011989.html",
       "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "Canadian stocks close higher amid hopes for year-end rally",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stocks-extend-gains-amid-124813472.html",
-      "publisher": "Investing.com",
       "related": "^GSPTSE",
       "time": "Latest"
     }
