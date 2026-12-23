@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-22T23:58:25.595446+00:00",
+  "updated_at": "2026-12-23T19:03:00.796669+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7318.0698,
-        "change_pct": -0.423,
+        "price": 7361.0098,
+        "change_pct": 0.161,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24745.9805,
-        "change_pct": -1.084,
+        "price": 24952.125,
+        "change_pct": -0.26,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 49781.2305,
-        "change_pct": -0.037,
+        "price": 50030.8711,
+        "change_pct": 0.464,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34952.2383,
-        "change_pct": -0.012,
+        "price": 35263.6211,
+        "change_pct": 0.878,
         "low_52w": 31317.4004,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.36,
-        "change_pct": 0.23,
+        "price": 52.86,
+        "change_pct": 1.187,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2676.8665,
-        "change_pct": -0.697,
+        "price": 2682.8738,
+        "change_pct": -0.474,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10802.3203,
-        "change_pct": 0.454,
-        "low_52w": 9866.0,
+        "price": 10907.4199,
+        "change_pct": 1.431,
+        "low_52w": 9866.5,
         "high_52w": 10978.2002
       },
       {
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 341.54,
-        "change_pct": -0.137,
+        "price": 342.895,
+        "change_pct": 0.259,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 458.91,
-        "change_pct": 0.033,
+        "price": 458.915,
+        "change_pct": 0.034,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 134.93,
-        "change_pct": -4.603,
+        "price": 139.0233,
+        "change_pct": -1.709,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 272.83,
-        "change_pct": 1.191,
+        "price": 272.295,
+        "change_pct": 0.992,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 259.7,
-        "change_pct": 0.263,
+        "price": 262.25,
+        "change_pct": 1.247,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 252.48,
-        "change_pct": 1.19,
+        "price": 255.64,
+        "change_pct": 2.457,
         "low_52w": 130.71,
-        "high_52w": 252.53
+        "high_52w": 255.64
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 172.89,
-        "change_pct": -0.046,
+        "price": 176.0,
+        "change_pct": 1.752,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -129,32 +129,32 @@
       {
         "symbol": "^IRX",
         "name": "US 13-week yield",
-        "price": 4.33,
-        "change_pct": 0.627,
+        "price": 4.335,
+        "change_pct": 0.744,
         "low_52w": 3.507,
-        "high_52w": 4.33
+        "high_52w": 4.335
       },
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.853,
-        "change_pct": -0.021,
+        "price": 4.867,
+        "change_pct": 0.268,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 5.011,
-        "change_pct": 0.02,
+        "price": 5.028,
+        "change_pct": 0.359,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.41,
-        "change_pct": 0.204,
+        "price": 5.425,
+        "change_pct": 0.482,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4343,
-        "change_pct": -0.546,
+        "price": 1.4364,
+        "change_pct": -0.003,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0707,
-        "change_pct": 0.244,
+        "price": 1.0678,
+        "change_pct": -0.267,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2796,
-        "change_pct": 0.096,
-        "low_52w": 1.276,
+        "price": 1.2749,
+        "change_pct": -0.23,
+        "low_52w": 1.2749,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.627,
-        "change_pct": -0.04,
+        "price": 161.774,
+        "change_pct": 0.051,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3616.8999,
-        "change_pct": -0.523,
+        "price": 3621.3999,
+        "change_pct": 0.391,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 84.33,
-        "change_pct": 2.917,
+        "price": 80.92,
+        "change_pct": -4.055,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.534,
-        "change_pct": 1.0,
+        "price": 3.151,
+        "change_pct": -11.959,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.487,
-        "change_pct": 1.311,
+        "price": 5.468,
+        "change_pct": 1.475,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -231,62 +231,69 @@
   "yield_curve": [
     {
       "term": "3M",
-      "value": 4.33
+      "value": 4.335
     },
     {
       "term": "5Y",
-      "value": 4.853
+      "value": 4.867
     },
     {
       "term": "10Y",
-      "value": 5.011
+      "value": 5.028
     },
     {
       "term": "30Y",
-      "value": 5.41
+      "value": 5.425
     }
   ],
   "news": [
     {
-      "title": "Consumer confidence has biggest monthly drop since April 2020",
-      "link": "https://finance.yahoo.com/video/consumer-confidence-has-biggest-monthly-drop-since-april-2020-214103545.html",
+      "title": "The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'",
+      "link": "https://finance.yahoo.com/video/the-sp-500-could-hit-8300-in-2027--and-your-portfolio-could-still-get-smoked-152745115.html",
       "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
-      "link": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Consumer confidence plunges in largest monthly drop since 2020",
-      "link": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Could 2026 be the year for a Santa Claus Rally?",
-      "link": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html",
+      "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+      "link": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
       "publisher": "Yahoo Finance Video",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
-      "link": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html",
+      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
       "publisher": "Yahoo Finance",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/",
-      "publisher": "Motley Fool",
+      "title": "Rising Power Demand and Pipeline Expansion Fuel DT Midstream (DTM) Growth Outlook",
+      "link": "https://finance.yahoo.com/energy/articles/rising-power-demand-pipeline-expansion-185727834.html",
+      "publisher": "Insider Monkey",
       "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "INNIO N.V. (INIO): Position Divested Following Post-IPO Pullback",
+      "link": "https://finance.yahoo.com/energy/articles/innio-n-v-inio-position-185508170.html",
+      "publisher": "Insider Monkey",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "The Williams Companies (WMB): Data Center Power Demand & LNG Export Expansion Anchor Maintained Position",
+      "link": "https://finance.yahoo.com/energy/articles/williams-companies-wmb-data-center-185148751.html",
+      "publisher": "Insider Monkey",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX futures edge higher ahead of key U.S. inflation data",
+      "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html",
+      "publisher": "Investing.com",
+      "related": "^GSPTSE",
       "time": "Latest"
     },
     {
@@ -321,13 +328,6 @@
       "title": "TSX closes green despite gold slump as investors await U.S. inflation data",
       "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-advance-amid-metals-143610435.html",
       "publisher": "Investing.com",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "5 winners and 5 losers that helped or hurt your portfolio in 2026",
-      "link": "https://financialpost.com/investing/5-winners-losers-helped-hurt-portfolio-2026/",
-      "publisher": "Financial Post",
       "related": "^GSPTSE",
       "time": "Latest"
     }
