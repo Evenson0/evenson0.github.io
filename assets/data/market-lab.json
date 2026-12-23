@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-23T19:03:00.796669+00:00",
+  "updated_at": "2026-12-23T23:44:41.726384+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7361.0098,
-        "change_pct": 0.161,
+        "price": 7378.4399,
+        "change_pct": 0.398,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24952.125,
-        "change_pct": -0.26,
+        "price": 25028.9629,
+        "change_pct": 0.047,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 50030.8711,
-        "change_pct": 0.464,
+        "price": 50106.4609,
+        "change_pct": 0.616,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35263.6211,
-        "change_pct": 0.878,
+        "price": 35274.8398,
+        "change_pct": 0.91,
         "low_52w": 31317.4004,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 52.86,
-        "change_pct": 1.187,
+        "price": 52.9,
+        "change_pct": 1.263,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2682.8738,
-        "change_pct": -0.474,
+        "price": 2688.7798,
+        "change_pct": -0.255,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 342.895,
-        "change_pct": 0.259,
+        "price": 342.43,
+        "change_pct": 0.123,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 458.915,
-        "change_pct": 0.034,
+        "price": 460.21,
+        "change_pct": 0.316,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 139.0233,
-        "change_pct": -1.709,
+        "price": 140.81,
+        "change_pct": -0.445,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 272.295,
-        "change_pct": 0.992,
+        "price": 273.24,
+        "change_pct": 1.343,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 262.25,
-        "change_pct": 1.247,
+        "price": 262.02,
+        "change_pct": 1.158,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 255.64,
-        "change_pct": 2.457,
+        "price": 256.16,
+        "change_pct": 2.665,
         "low_52w": 130.71,
-        "high_52w": 255.64
+        "high_52w": 256.16
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 176.0,
-        "change_pct": 1.752,
+        "price": 176.08,
+        "change_pct": 1.798,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -137,8 +137,8 @@
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.867,
-        "change_pct": 0.268,
+        "price": 4.869,
+        "change_pct": 0.309,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
@@ -153,8 +153,8 @@
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.425,
-        "change_pct": 0.482,
+        "price": 5.426,
+        "change_pct": 0.5,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,8 +163,8 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4364,
-        "change_pct": -0.003,
+        "price": 1.4365,
+        "change_pct": 0.007,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
@@ -179,16 +179,16 @@
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2749,
-        "change_pct": -0.23,
-        "low_52w": 1.2749,
+        "price": 1.2751,
+        "change_pct": -0.209,
+        "low_52w": 1.2751,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.774,
-        "change_pct": 0.051,
+        "price": 161.819,
+        "change_pct": 0.079,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3621.3999,
-        "change_pct": 0.391,
+        "price": 3642.0,
+        "change_pct": 0.962,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 80.92,
-        "change_pct": -4.055,
+        "price": 81.23,
+        "change_pct": -3.687,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.151,
-        "change_pct": -11.959,
+        "price": 3.19,
+        "change_pct": -10.869,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.468,
-        "change_pct": 1.475,
+        "price": 5.5035,
+        "change_pct": 2.134,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -235,7 +235,7 @@
     },
     {
       "term": "5Y",
-      "value": 4.867
+      "value": 4.869
     },
     {
       "term": "10Y",
@@ -243,7 +243,7 @@
     },
     {
       "term": "30Y",
-      "value": 5.425
+      "value": 5.426
     }
   ],
   "news": [
@@ -262,35 +262,42 @@
       "time": "Latest"
     },
     {
-      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
-      "publisher": "Yahoo Finance",
+      "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+      "link": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce",
+      "publisher": "InvestorsHub",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Rising Power Demand and Pipeline Expansion Fuel DT Midstream (DTM) Growth Outlook",
-      "link": "https://finance.yahoo.com/energy/articles/rising-power-demand-pipeline-expansion-185727834.html",
-      "publisher": "Insider Monkey",
+      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "INNIO N.V. (INIO): Position Divested Following Post-IPO Pullback",
-      "link": "https://finance.yahoo.com/energy/articles/innio-n-v-inio-position-185508170.html",
-      "publisher": "Insider Monkey",
+      "title": "Does FDL Protect Your Stocks In A Crash?",
+      "link": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23",
+      "publisher": "Trefis",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The Williams Companies (WMB): Data Center Power Demand & LNG Export Expansion Anchor Maintained Position",
-      "link": "https://finance.yahoo.com/energy/articles/williams-companies-wmb-data-center-185148751.html",
-      "publisher": "Insider Monkey",
+      "title": "Why Did SharkNinja Stock Fall?",
+      "link": "https://www.trefis.com/stock/sn/articles/638073/why-did-sharkninja-stock-fall/2026-12-23",
+      "publisher": "Trefis",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "TSX futures edge higher ahead of key U.S. inflation data",
+      "title": "TSX Closer: Index Climbs to Two-Week High As Base Metal Sector Leads Gains",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-climbs-two-212703054.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX rises as Canada GDP meets estimates, gold limit gains",
       "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html",
       "publisher": "Investing.com",
       "related": "^GSPTSE",
@@ -321,13 +328,6 @@
       "title": "TSX Closer: The Index Climbs 0.5% as Energy and Industrials Lead Gains",
       "link": "https://finance.yahoo.com/economy/articles/tsx-closer-index-climbs-0-212109214.html",
       "publisher": "MT Newswires",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "TSX closes green despite gold slump as investors await U.S. inflation data",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-advance-amid-metals-143610435.html",
-      "publisher": "Investing.com",
       "related": "^GSPTSE",
       "time": "Latest"
     }
