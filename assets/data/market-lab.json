@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:49:23.992921+00:00",
+  "updated_at": "2026-12-24T23:30:24.436573+00:00",
   "assets": {
     "Indices": [
       {
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4349,
-        "change_pct": 0.043,
+        "price": 1.4334,
+        "change_pct": -0.063,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0709,
-        "change_pct": 0.056,
+        "price": 1.07,
+        "change_pct": -0.03,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2799,
-        "change_pct": 0.008,
+        "price": 1.28,
+        "change_pct": 0.017,
         "low_52w": 1.276,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.884,
-        "change_pct": 0.17,
+        "price": 161.934,
+        "change_pct": 0.201,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -262,30 +262,30 @@
       "time": "Latest"
     },
     {
-      "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-      "publisher": "Yahoo Finance",
+      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html",
-      "publisher": "MT Newswires",
+      "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html",
-      "publisher": "Investing.com",
+      "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html",
+      "publisher": "Zacks",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Five Years Ago, Royal Caribbean Was Losing Billions. $1,000 Invested Then Is Worth More Than $4,000 Now",
-      "link": "https://247wallst.com/investing/2026/12/24/five-years-ago-royal-caribbean-was-losing-billions-1000-invested-then-is-worth-more-than-4000-now/",
-      "publisher": "24/7 Wall St.",
+      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html",
+      "publisher": "Zacks",
       "related": "^GSPC",
       "time": "Latest"
     },
