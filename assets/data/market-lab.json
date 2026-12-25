@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:45:22.316660+00:00",
+  "updated_at": "2026-12-25T23:13:56.150425+00:00",
   "assets": {
     "Indices": [
       {
@@ -171,16 +171,16 @@
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0716,
-        "change_pct": 0.386,
+        "price": 1.0704,
+        "change_pct": 0.278,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2792,
-        "change_pct": 0.325,
+        "price": 1.2796,
+        "change_pct": 0.362,
         "low_52w": 1.275,
         "high_52w": 1.3825
       },
@@ -248,43 +248,43 @@
   ],
   "news": [
     {
-      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
       "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "5 Stocks That Historically Rally After Christmas",
-      "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication",
-      "publisher": "BeInCrypto",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/deere-0-since-last-earnings-153002508.html",
-      "publisher": "Zacks",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "This 1 Stock Hasn’t Had a Down Year Since 2008",
-      "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/",
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
       "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html",
-      "publisher": "Insider Monkey",
+      "title": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
+      "link": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
-      "link": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
+      "title": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
+      "link": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+      "link": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/",
       "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
