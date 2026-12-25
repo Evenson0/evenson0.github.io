@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:30:24.436573+00:00",
+  "updated_at": "2026-12-25T18:45:22.316660+00:00",
   "assets": {
     "Indices": [
       {
@@ -29,7 +29,7 @@
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35460.25,
+        "price": 35460.3008,
         "change_pct": 0.526,
         "low_52w": 31317.4004,
         "high_52w": 36957.6016
@@ -45,7 +45,7 @@
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2701.3967,
+        "price": 2701.3999,
         "change_pct": 0.469,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
@@ -61,8 +61,8 @@
       {
         "symbol": "^N225",
         "name": "Nikkei 225",
-        "price": 60196.6289,
-        "change_pct": -1.339,
+        "price": 60615.3906,
+        "change_pct": 0.696,
         "low_52w": 50339.4805,
         "high_52w": 72366.3438
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4334,
-        "change_pct": -0.063,
+        "price": 1.4341,
+        "change_pct": -0.179,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.07,
-        "change_pct": -0.03,
+        "price": 1.0716,
+        "change_pct": 0.386,
         "low_52w": 1.0672,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.28,
-        "change_pct": 0.017,
-        "low_52w": 1.276,
+        "price": 1.2792,
+        "change_pct": 0.325,
+        "low_52w": 1.275,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 161.934,
-        "change_pct": 0.201,
+        "price": 161.8,
+        "change_pct": -0.006,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -213,16 +213,16 @@
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 3.125,
-        "change_pct": -11.798,
+        "price": 3.444,
+        "change_pct": -2.794,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.5135,
-        "change_pct": 1.894,
+        "price": 5.455,
+        "change_pct": 0.813,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -248,44 +248,44 @@
   ],
   "news": [
     {
-      "title": "With a year-end rally in sight, what's in store for markets this January?",
-      "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html",
-      "publisher": "Yahoo Finance Video",
+      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-      "link": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-      "publisher": "Yahoo Finance",
+      "title": "5 Stocks That Historically Rally After Christmas",
+      "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication",
+      "publisher": "BeInCrypto",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html",
+      "title": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/deere-0-since-last-earnings-153002508.html",
       "publisher": "Zacks",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html",
-      "publisher": "Zacks",
+      "title": "This 1 Stock Hasn’t Had a Down Year Since 2008",
+      "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html",
+      "publisher": "Insider Monkey",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
+      "link": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
