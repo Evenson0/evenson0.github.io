@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-30T19:38:01.936404+00:00",
+  "updated_at": "2026-12-31T00:41:01.859260+00:00",
   "assets": {
     "Indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7303.1099,
-        "change_pct": -1.221,
+        "price": 7331.4399,
+        "change_pct": -0.838,
         "low_52w": 6343.7202,
         "high_52w": 7818.9302
       },
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24579.3555,
-        "change_pct": -1.432,
+        "price": 24729.8184,
+        "change_pct": -0.828,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": 49874.8281,
-        "change_pct": -1.152,
+        "price": 49962.5117,
+        "change_pct": -0.978,
         "low_52w": 45166.6406,
         "high_52w": 54349.1211
       },
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35334.8086,
-        "change_pct": -0.558,
+        "price": 35318.8711,
+        "change_pct": -0.603,
         "low_52w": 31317.4004,
         "high_52w": 36957.6016
       },
       {
         "symbol": "XIU.TO",
         "name": "S&P/TSX 60 ETF",
-        "price": 53.1,
-        "change_pct": -0.469,
+        "price": 53.09,
+        "change_pct": -0.487,
         "low_52w": 46.23,
         "high_52w": 54.9
       },
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2640.9216,
-        "change_pct": -1.69,
+        "price": 2645.1746,
+        "change_pct": -1.532,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
       },
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10948.6299,
-        "change_pct": 0.029,
+        "price": 10945.5,
+        "change_pct": 0.069,
         "low_52w": 9894.2002,
         "high_52w": 10978.2002
       },
@@ -71,56 +71,56 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 338.5308,
-        "change_pct": -1.418,
+        "price": 339.98,
+        "change_pct": -0.996,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 458.11,
-        "change_pct": -0.808,
+        "price": 462.17,
+        "change_pct": 0.071,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 135.395,
-        "change_pct": -3.365,
+        "price": 136.67,
+        "change_pct": -2.455,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 270.05,
-        "change_pct": -1.438,
+        "price": 271.84,
+        "change_pct": -0.785,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
       {
         "symbol": "RY.TO",
         "name": "Royal Bank",
-        "price": 263.45,
-        "change_pct": -0.325,
+        "price": 262.64,
+        "change_pct": -0.632,
         "low_52w": 218.5,
         "high_52w": 305.74
       },
       {
         "symbol": "SHOP.TO",
         "name": "Shopify",
-        "price": 251.77,
-        "change_pct": -1.502,
+        "price": 253.96,
+        "change_pct": -0.646,
         "low_52w": 130.71,
         "high_52w": 257.88
       },
       {
         "symbol": "CNR.TO",
         "name": "Canadian National",
-        "price": 178.85,
-        "change_pct": -0.061,
+        "price": 178.59,
+        "change_pct": -0.207,
         "low_52w": 130.79,
         "high_52w": 184.51
       }
@@ -137,24 +137,24 @@
       {
         "symbol": "^FVX",
         "name": "US 5-year yield",
-        "price": 4.864,
-        "change_pct": -0.654,
+        "price": 4.87,
+        "change_pct": -0.531,
         "low_52w": 3.512,
         "high_52w": 5.089
       },
       {
         "symbol": "^TNX",
         "name": "US 10-year yield",
-        "price": 5.052,
-        "change_pct": -0.237,
+        "price": 5.056,
+        "change_pct": -0.158,
         "low_52w": 3.962,
         "high_52w": 5.311
       },
       {
         "symbol": "^TYX",
         "name": "US 30-year yield",
-        "price": 5.467,
-        "change_pct": 0.128,
+        "price": 5.471,
+        "change_pct": 0.201,
         "low_52w": 4.633,
         "high_52w": 5.665
       }
@@ -163,32 +163,32 @@
       {
         "symbol": "CAD=X",
         "name": "USD / CAD",
-        "price": 1.4427,
-        "change_pct": 0.541,
+        "price": 1.4426,
+        "change_pct": 0.103,
         "low_52w": 1.3492,
         "high_52w": 1.4481
       },
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0606,
-        "change_pct": -0.658,
-        "low_52w": 1.0606,
+        "price": 1.06,
+        "change_pct": -0.276,
+        "low_52w": 1.06,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2703,
-        "change_pct": -0.586,
-        "low_52w": 1.2703,
+        "price": 1.2699,
+        "change_pct": -0.263,
+        "low_52w": 1.2699,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 162.281,
-        "change_pct": -0.186,
+        "price": 162.382,
+        "change_pct": -0.218,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3539.8,
-        "change_pct": -0.685,
+        "price": 3530.1001,
+        "change_pct": -0.957,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 76.63,
-        "change_pct": -2.914,
+        "price": 77.24,
+        "change_pct": -2.141,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 2.733,
-        "change_pct": -11.266,
+        "price": 2.765,
+        "change_pct": -10.227,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 5.49,
-        "change_pct": 2.083,
+        "price": 5.506,
+        "change_pct": 2.38,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -235,25 +235,18 @@
     },
     {
       "term": "5Y",
-      "value": 4.864
+      "value": 4.87
     },
     {
       "term": "10Y",
-      "value": 5.052
+      "value": 5.056
     },
     {
       "term": "30Y",
-      "value": 5.467
+      "value": 5.471
     }
   ],
   "news": [
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-      "publisher": "Yahoo Finance",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
     {
       "title": "Could 2027 be the year for industrials and pharma stocks?",
       "link": "https://finance.yahoo.com/video/could-2027-be-the-year-for-industrials-and-pharma-stocks-182825618.html",
@@ -283,14 +276,28 @@
       "time": "Latest"
     },
     {
-      "title": "This Fund Manager Says UBER, LYFT Are Being ‘Disrupted’ Amid Rise In Autonomous Driving",
-      "link": "https://stocktwits.com/news-articles/markets/equity/this-fund-manager-says-uber-lyft-are-being-disrupted-amid-rise-in-autonomous-driving/cNdzBflRaQz",
+      "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times",
+      "link": "https://www.fool.com/investing/2026/12/30/4-financial-stocks-to-buy-that-rose-in-2022-while-the-fed-raised-rates-7-times/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
       "publisher": "Stocktwits",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Canada stocks inch up ahead of Fed minutes; set for 12% annual rally",
+      "title": "TSX Closer: Index Gives Back Prior Session's Gains as Base Metals Lead Declines",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-gives-back-212752341.html",
+      "publisher": "MT Newswires",
+      "related": "^GSPTSE",
+      "time": "Latest"
+    },
+    {
+      "title": "TSX ends lower on base metal and battery metal stocks, hawkish Fed minutes",
       "link": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-flat-ahead-fed-132411893.html",
       "publisher": "Investing.com",
       "related": "^GSPTSE",
@@ -321,13 +328,6 @@
       "title": "Brookfield Renewable Partners (TSX:BEP) Shares Look 45% Above Fair Value Following Shelf Filing",
       "link": "https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-partners-tsx-bep-060658597.html",
       "publisher": "Simply Wall St.",
-      "related": "^GSPTSE",
-      "time": "Latest"
-    },
-    {
-      "title": "S&P/TSX Composite Index Extends Gains to Two-Week High As Healthcare Stocks Rise",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-tsx-composite-index-extends-181051618.html",
-      "publisher": "MT Newswires",
       "related": "^GSPTSE",
       "time": "Latest"
     }
