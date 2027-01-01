@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:25:46.046243+00:00",
+  "updated_at": "2027-01-01T19:55:51.604379+00:00",
   "assets": {
     "Indices": [
       {
@@ -13,7 +13,7 @@
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24493.168,
+        "price": 24493.1699,
         "change_pct": -0.957,
         "low_52w": 20794.6406,
         "high_52w": 27599.7891
@@ -29,7 +29,7 @@
       {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35173.1211,
+        "price": 35173.1016,
         "change_pct": -0.413,
         "low_52w": 31317.4004,
         "high_52w": 36957.6016
@@ -45,7 +45,7 @@
       {
         "symbol": "^RUT",
         "name": "Russell 2000",
-        "price": 2621.4421,
+        "price": 2621.4399,
         "change_pct": -0.897,
         "low_52w": 2414.01,
         "high_52w": 3068.4199
@@ -53,8 +53,8 @@
       {
         "symbol": "^FTSE",
         "name": "FTSE 100",
-        "price": 10948.5996,
-        "change_pct": 0.028,
+        "price": 10960.2998,
+        "change_pct": 0.107,
         "low_52w": 9894.2002,
         "high_52w": 10978.2002
       },
@@ -71,32 +71,32 @@
       {
         "symbol": "AAPL",
         "name": "Apple",
-        "price": 339.98,
-        "change_pct": -0.996,
+        "price": 337.33,
+        "change_pct": -0.779,
         "low_52w": 246.63,
         "high_52w": 358.54
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "price": 462.17,
-        "change_pct": 0.071,
+        "price": 457.31,
+        "change_pct": -1.052,
         "low_52w": 352.83,
         "high_52w": 555.8
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 136.67,
-        "change_pct": -2.455,
+        "price": 134.85,
+        "change_pct": -1.332,
         "low_52w": 119.22,
         "high_52w": 239.24
       },
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "price": 271.84,
-        "change_pct": -0.785,
+        "price": 270.02,
+        "change_pct": -0.67,
         "low_52w": 198.79,
         "high_52w": 284.02
       },
@@ -171,24 +171,24 @@
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0597,
-        "change_pct": -0.302,
-        "low_52w": 1.0597,
+        "price": 1.0552,
+        "change_pct": -0.427,
+        "low_52w": 1.0552,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2701,
-        "change_pct": -0.248,
-        "low_52w": 1.2701,
+        "price": 1.2667,
+        "change_pct": -0.267,
+        "low_52w": 1.2667,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 162.427,
-        "change_pct": -0.19,
+        "price": 162.55,
+        "change_pct": 0.076,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -197,32 +197,32 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "price": 3588.8999,
-        "change_pct": 1.565,
+        "price": 3596.7,
+        "change_pct": 1.786,
         "low_52w": 3515.3999,
         "high_52w": 5318.3999
       },
       {
         "symbol": "CL=F",
         "name": "WTI Crude",
-        "price": 80.64,
-        "change_pct": 5.605,
+        "price": 80.87,
+        "change_pct": 5.906,
         "low_52w": 55.99,
         "high_52w": 112.95
       },
       {
         "symbol": "NG=F",
         "name": "Natural Gas",
-        "price": 2.697,
-        "change_pct": -1.856,
+        "price": 2.689,
+        "change_pct": -2.147,
         "low_52w": 2.523,
         "high_52w": 7.46
       },
       {
         "symbol": "HG=F",
         "name": "Copper",
-        "price": 6.026,
-        "change_pct": 10.925,
+        "price": 5.9815,
+        "change_pct": 10.106,
         "low_52w": 5.2225,
         "high_52w": 6.8035
       }
@@ -248,44 +248,44 @@
   ],
   "news": [
     {
-      "title": "In 2026, geopolitics took a front seat for investors",
-      "link": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html",
-      "publisher": "Yahoo Finance",
+      "title": "Why Rubrik Stock Surged 17.6% This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
-      "link": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html",
-      "publisher": "Yahoo Finance",
+      "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+      "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq",
+      "publisher": "TIKR",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
-      "link": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html",
-      "publisher": "Yahoo Finance Video",
+      "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+      "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-      "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html",
-      "publisher": "Yahoo Finance Video",
+      "title": "Why Arqit Quantum Stock Surged 21% This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/",
+      "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "The stock market's easy-money era is over, and investors need a new game plan for 2027",
-      "link": "https://finance.yahoo.com/markets/article/the-stock-markets-easy-money-era-is-over-and-investors-need-a-new-game-plan-for-2027-135617097.html",
-      "publisher": "Yahoo Finance",
+      "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+      "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/",
+      "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html",
-      "publisher": "Reuters",
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html",
+      "publisher": "Investing.com",
       "related": "^GSPC",
       "time": "Latest"
     },
