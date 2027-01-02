@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:55:51.604379+00:00",
+  "updated_at": "2027-01-02T01:13:52.064573+00:00",
   "assets": {
     "Indices": [
       {
@@ -171,24 +171,24 @@
       {
         "symbol": "EURUSD=X",
         "name": "EUR / USD",
-        "price": 1.0552,
-        "change_pct": -0.427,
-        "low_52w": 1.0552,
+        "price": 1.0597,
+        "change_pct": -0.302,
+        "low_52w": 1.0597,
         "high_52w": 1.2018
       },
       {
         "symbol": "GBPUSD=X",
         "name": "GBP / USD",
-        "price": 1.2667,
-        "change_pct": -0.267,
-        "low_52w": 1.2667,
+        "price": 1.2701,
+        "change_pct": -0.248,
+        "low_52w": 1.2701,
         "high_52w": 1.3825
       },
       {
         "symbol": "JPY=X",
         "name": "USD / JPY",
-        "price": 162.55,
-        "change_pct": 0.076,
+        "price": 162.427,
+        "change_pct": -0.19,
         "low_52w": 152.453,
         "high_52w": 163.864
       }
@@ -248,44 +248,44 @@
   ],
   "news": [
     {
-      "title": "Why Rubrik Stock Surged 17.6% This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/",
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+      "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/",
       "publisher": "Motley Fool",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
-      "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq",
-      "publisher": "TIKR",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
-      "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "Why Arqit Quantum Stock Surged 21% This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/",
-      "publisher": "Motley Fool",
-      "related": "^GSPC",
-      "time": "Latest"
-    },
-    {
-      "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
-      "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/",
+      "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+      "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/",
       "publisher": "24/7 Wall St.",
       "related": "^GSPC",
       "time": "Latest"
     },
     {
-      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html",
-      "publisher": "Investing.com",
+      "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+      "link": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/",
+      "publisher": "Motley Fool",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+      "link": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/",
+      "publisher": "24/7 Wall St.",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Every major Wall Street S&P 500 price target for 2027",
+      "link": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more",
+      "publisher": "TheStreet",
+      "related": "^GSPC",
+      "time": "Latest"
+    },
+    {
+      "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+      "link": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc",
+      "publisher": "TIKR",
       "related": "^GSPC",
       "time": "Latest"
     },
